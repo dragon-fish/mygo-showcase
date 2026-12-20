@@ -1380,3 +1380,13 @@
   author: dacsang97
   mode: native
   image: images/gorca.png
+
+- name: Ave Mujica
+  description: >-
+    An experimental compiler that turns JSX-style markup into Go calls to
+    MyGo's native UI. Its five-track drum machine shows reactive text, nested
+    components and keyed lists in a playable 16-step sequencer.
+  url: https://github.com/dragon-fish/avemujica
+  author: dragon-fish
+  mode: native
+  image: images/ave-mujica.png
